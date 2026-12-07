@@ -1,0 +1,9 @@
+# Normalize line endings for all files that Git considers text files.
+* text=auto eol=lf
+
+# Not needed by users who install the addon from the Asset Library:
+# keep them in the repository (the store page links to them) but leave
+# them out of the download package.
+project.godot export-ignore
+icon.png export-ignore
+screenshots/ export-ignore

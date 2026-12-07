@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/glyph_reveal_label/glyph_reveal_label.gd" id="1_script"]
+
+[node name="GlyphRevealLabel" type="Label"]
+script = ExtResource("1_script")
